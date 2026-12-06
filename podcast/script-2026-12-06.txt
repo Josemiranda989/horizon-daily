@@ -1,0 +1,87 @@
+Daily, el resumen diario de tecnología e inteligencia artificial.
+Edición del 6 de diciembre de 2026.
+
+Comenzamos con las noticias más destacadas del día.
+
+Anthropic y OpenAI advierten conjuntamente de avances que amenazan RSA y ECC
+Anthropic y OpenAI publicaron una declaración conjunta en la que reconocen avances recientes en criptografía que podrían comprometer algoritmos de clave pública ampliamente usados como RSA y ECC, y anunciaron que restringen el acceso a los hallazgos y no publican sus métodos ni cronogramas. El anuncio es relevante porque RSA y ECC sustentan TLS, las firmas digitales y el intercambio de claves en internet; un debilitamiento creíble obligaría a migrar a alternativas poscuánticas u otras y afectaría a organizaciones en todo el mundo. Las empresas no han publicado los métodos ni los plazos exactos del hallazgo, aunque la discusión comunitaria destaca la especulación de que la seguridad de las claves de curva elíptica de N bits podría bajar de N/2 a N/3 bits, sin que la criptografía se vuelva trivial de romper; el impacto práctico exacto sigue sin confirmarse.
+
+Pasamos a la siguiente noticia.
+
+Sí, es probable que la curva P-256 esté comprometida
+Un nuevo artículo y el debate asociado señalan que la curva elíptica NIST P-256 probablemente está comprometida, lo que apunta a una posible ruptura criptográfica específica de curvas que debilitaría sistemas basados en seguridad ECC de 128 bits. P-256 es una de las curvas elípticas más utilizadas en TLS, WebAuthn, DNSSEC y aprovisionamiento de eSIM; una ruptura práctica podría exponer tráfico cifrado y datos capturados. El debate destaca que el registro de eSIM usa HTTPS con una CA raíz dedicada integrada en los chips eUICC y basada en P-256; los comentaristas especulan con una ruptura "little-b" específica de curvas y no con una ruptura general de RSA 2048. P-256 todavía se considera capaz de ofrecer unos 128 bits de seguridad, por lo que la afirmación es grave aunque aún no está totalmente confirmada.
+
+Pasamos a la siguiente noticia.
+
+OpenSSH incorpora soporte para firmas compuestas ML-DSA 87 / ECDSA P-384
+OpenSSH incorporó soporte para el tipo de firma compuesta experimental ssh-mldsa87-p384, que combina el algoritmo postcuántico ML-DSA-87 con el clásico ECDSA P-384, además de soporte para certificados. La función está en el árbol de desarrollo, pero no viene activada por defecto. Esto ayuda a que la autenticación SSH combine una firma clásica ampliamente confiable con una postcuántica, reduciendo el riesgo si alguno de los dos esquemas se rompe más adelante. Es importante para el acceso remoto seguro a largo plazo mientras la industria se prepara para migrar a criptografía resistente a la computación cuántica. El nuevo tipo de clave es ssh-mldsa87-p384, con el tipo de certificado correspondiente ssh-mldsa87-p384-cert, y sigue la especificación draft-ietf-sshm-composite-sigs-01. OpenSSH mantiene el algoritmo desactivado por defecto por ahora, mientras que ML-DSA-87 está estandarizado como FIPS 204.
+
+Pasamos a la siguiente noticia.
+
+Intel confirma una falla incorregible de Hyper-Threading en varias CPU
+Intel ha confirmado una falla incorregible que afecta a Hyper-Threading en procesadores Alder Lake (12.ª generación), Raptor Lake (13.ª generación), Meteor Lake y algunos Core Ultra 200U. El problema está documentado en los documentos de erratas de Intel y no puede corregirse mediante parches de software o microcódigo. Es relevante porque Hyper-Threading se usa ampliamente para mejorar el rendimiento de las CPU y una falla de hardware incurable podría afectar al rendimiento, la estabilidad o la seguridad de muchos equipos de consumo y empresariales. Además, se suma al escrutinio sobre la fiabilidad de los procesadores Intel tras los problemas recientes de estabilidad de Raptor Lake. Las series afectadas incluyen Alder Lake (Gen12), Raptor Lake (Gen13), Meteor Lake (Intel Core Ultra Gen1) y algunos procesadores Core Ultra 200U denominados ARL080. Los documentos de erratas de Intel y un PDF con ID 11862 se citan como fuentes oficiales, y el fallo se considera incorregible porque se encuentra en el hardware.
+
+Pasamos a la siguiente noticia.
+
+La lección amarga aplicada al diseño de memoria de agentes
+El ensayo aplica la "lección amarga" de Richard Sutton al diseño de memoria de agentes y propone tratarla como información que reduce la incertidumbre futura, en lugar de usar reglas complejas hechas a mano. Plantea que los sistemas de memoria de los agentes deberían actualizar la representación del mundo del modelo con la información obtenida durante la interacción. Es relevante porque la memoria es una debilidad central en muchos sistemas de agentes autónomos, y plantearla como actualización de información que reduce la incertidumbre podría favorecer diseños más simples y escalables frente a arquitecturas de memoria frágiles basadas en reglas. Podría influir en cómo los desarrolladores construyen agentes con LLM de larga duración que necesitan conservar preferencias del usuario y contexto. El artículo se centra en un principio de diseño y no en una implementación o herramienta específica. El autor señala en la discusión que gran parte de la complejidad del diseño de memoria se desmorona cuando la memoria se entiende como información que reduce la incertidumbre futura, incluida la representación del usuario y sus preferencias.
+
+Pasamos a la siguiente noticia.
+
+Le di a Claude un dron de 100 dólares y algunas instrucciones
+Un experimento de Oleks Gorpynich demuestra que Claude, de Anthropic, puede pilotar un dron de 100 dólares a partir de vídeo e instrucciones en lenguaje natural, en lugar de usar un sistema de autonomía especializado. Sugiere que los modelos multimodales de propósito general pueden empezar a sustituir costosos sistemas de autonomía creados a medida para robótica, lo que podría reducir costos y complejidad en drones y sistemas similares. El montaje envía una transmisión de vídeo a Claude, que toma decisiones de control para un dron de bajo costo en interiores. Los comentaristas advierten que el bucle de control es mucho más lento de lo ideal para el vuelo en tiempo real y que la estimación de profundidad, como Depth Anything V2, es poco fiable en exteriores.
+
+Pasamos a la siguiente noticia.
+
+Necesitamos al menos un tercer sistema operativo móvil
+Una entrada del blog de OValerio plantea que el ecosistema móvil necesita al menos un tercer sistema operativo para romper el duopolio de Android e iOS, y generó un amplio debate en Hacker News sobre Linux móvil, regulación y obstáculos de hardware. Una tercera opción viable podría aumentar la competencia, reducir la dependencia de los dos ecosistemas dominantes y ofrecer a los usuarios más privacidad, control y vida útil de los dispositivos. La discusión muestra que alcanzar ese objetivo depende menos de crear el software que de resolver barreras regulatorias y de hardware. Los comentarios destacan a PostmarketOS y Ubuntu Touch como alternativas Linux existentes, pero señalan barreras como bandas base propietarias, cargadores de arranque cerrados, controladores de hardware faltantes y dependencia de los protocolos celulares SS7/DIAMETER. Un comentarista sostiene que un tercer sistema exitoso probablemente tendría que construirse junto con hardware dedicado.
+
+Pasamos a la siguiente noticia.
+
+Funcionario de EE. UU.: China probó un arma espacial nueva sin precedentes
+Un funcionario estadounidense afirmó que China aparentemente probó un nuevo tipo de arma espacial y lo describió como algo que Estados Unidos no ha hecho. La afirmación sugiere una capacidad militar novedosa y potencialmente sin precedentes que podría afectar la seguridad espacial e intensificar la competencia estratégica entre Estados Unidos y China. El informe ofrece pocos detalles sobre el tipo de arma, la fecha del ensayo o el objetivo. La evidencia pública se limita a la declaración oficial y a la frase de que China hizo algo que Estados Unidos no ha hecho.
+
+Pasamos a la siguiente noticia.
+
+Estudio: uno de cada cuatro videos recomendados en TikTok incumplió normas para adolescentes
+Un estudio con cuentas falsas de adolescentes halló que las recomendaciones de TikTok impulsaban videos de looksmaxxing y autolesiones, y que aproximadamente uno de cada cuatro videos recomendados incumplía las propias políticas de seguridad de la plataforma. El resultado sugiere que el sistema de recomendaciones de TikTok puede estar dirigiendo a adolescentes vulnerables hacia material dañino pese a las salvaguardas declaradas, y podría intensificar el escrutinio regulatorio sobre la amplificación algorítmica. Esto cobra relevancia porque la Unión Europea ya acusó a TikTok por los efectos nocivos de su madriguera algorítmica. Los investigadores emplearon cuentas falsas de adolescentes para simular lo que ven los menores, por lo que el estudio quizá no refleje todos los comportamientos reales, pero señala brechas amplias en la aplicación de las propias normas de TikTok. El contenido marcado incluía material de looksmaxxing y autolesiones.
+
+Pasamos a la siguiente noticia.
+
+Microsoft presenta el modelo de reconocimiento de voz MAI Transcribe 2.5
+Microsoft anunció MAI Transcribe 2.5, un nuevo modelo de reconocimiento de voz que supera a MAI Transcribe 2 en velocidad, precisión y diarización, admite 65 idiomas y hasta 10.000 palabras clave, y cuesta $0.10 por hora de audio. El lanzamiento refuerza la posición de Microsoft en la IA de voz multilingüe y podría presionar a los competidores a mejorar la precisión en acentos y dialectos, además de ofrecer transcripción más económica para resúmenes de reuniones, agentes de voz y herramientas de accesibilidad. MAI Transcribe 2.5 admite 65 idiomas, frente a los 60 de MAI Transcribe 2, y está disponible mediante Azure AI Speech Service y Foundry a $0.10 por hora de audio; también gestiona la diarización de hablantes y el reconocimiento de palabras clave personalizadas.
+
+Pasamos a la siguiente noticia.
+
+Gaia publica un mapa de dos mil millones de estrellas de la Vía Láctea
+La misión Gaia de la ESA ha publicado un nuevo catálogo que cartografía dos mil millones de estrellas de la Vía Láctea y de más allá, y la entrega incluye el hallazgo reportado del agujero negro conocido más cercano a la Tierra. Este enorme conjunto de datos astrométricos ofrece a los astrónomos una visión tridimensional mucho más detallada de la Vía Láctea, ayuda a perfeccionar los modelos de su estructura y evolución, y sirve como datos abiertos para muchos proyectos derivados. Gaia mide posiciones, distancias y movimientos estelares mediante astrometría, y este catálogo abarca objetos más brillantes que la magnitud 20, aproximadamente el 1 % de la población estelar de la Vía Láctea. La nave operó cerca del punto de Lagrange L2 Sol-Tierra y fue lanzada en 2013.
+
+Pasamos a la siguiente noticia.
+
+OpenBridge: un estándar moderno para interfaces industriales
+OpenBridge, un sistema de diseño de código abierto liderado por el Ocean Industries Concept Lab de la Escuela de Arquitectura y Diseño de Oslo (AHO), se presenta como un estándar moderno para interfaces industriales y marítimas, con respaldo del Consejo de Investigación de Noruega, la Lloyd’s Register Foundation y la UE. Busca modernizar el diseño rezagado de las interfaces industriales y mejorar la seguridad, la eficiencia y la coherencia en sistemas marítimos e industriales complejos; al alinearse con normativas internacionales, podría influir en cómo fabricantes y operadores crean y evalúan interfaces de puentes de mando y salas de control. OpenBridge es un sistema de diseño y biblioteca de componentes de código abierto alineado con la norma IEC 62288, las directrices de la OMI y las notaciones de clase de DNV, y está construido con Lit. Su implementación móvil recibió críticas por parecer poco madura, aunque el trabajo central cuenta con respaldo académico e institucional.
+
+Pasamos a la siguiente noticia.
+
+Open Music Theory es un libro de texto abierto de teoría musical universitaria
+Open Music Theory, un recurso educativo abierto de teoría musical de nivel universitario, fue compartido en Hacker News y generó debate por su cobertura amplia y sus numerosos ejemplos musicales. Ofrece instrucción gratuita y de alta calidad en teoría musical, lo que puede reducir barreras para estudiantes y autodidactas; además, los comentarios expertos ponen de relieve debates más amplios sobre cómo debe enseñarse y aplicarse la teoría musical. Los comentarios señalan que la versión 2 parece no tener control de versiones público, que el contenido corresponde aproximadamente a los dos primeros años de teoría universitaria y que tres autores están afiliados a CNU, GMU y JMU; un comentarista también destacó el Virginia OER Impact Award.
+
+Pasamos a la siguiente noticia.
+
+Mistral Vibe sustituye a Le Chat como agente para bases de código grandes
+Mistral AI ha renombrado Le Chat como Mistral Vibe, posicionándolo como un agente de chat y programación enfocado en bases de código grandes; ofrece una extensión para VS Code y puede usar tanto los modelos propios de Mistral como GLM y DeepSeek, alojados en servidores europeos de Mistral, según los usuarios. Esto ofrece a los desarrolladores una alternativa alojada en Europa frente a herramientas como Claude Code y puede reforzar la soberanía digital europea, al tiempo que compite en el creciente mercado de agentes de programación con IA. El cambio de marca conserva todas las conversaciones, configuraciones y planes existentes de Le Chat; sin embargo, la página del producto resulta poco clara según algunos usuarios, y varios consideran que el agente es suficiente para el desarrollo habitual, aunque no siempre equivalente a los modelos frontera más avanzados.
+
+Pasamos a la siguiente noticia.
+
+Datasette Agent trae un asistente de IA al análisis de datos en SQLite.
+En el video del Día 4 de Datasette Advent, Simon Willison presenta Datasette Agent, un asistente de IA para Datasette que ayuda a explorar y analizar datos en una base de datos SQLite. La demostración también muestra la integración con Datasette Charts, incluida la solicitud al agente de añadir anotaciones para explicar una brecha en los datos visualizados. Esto hace que el análisis exploratorio de datos en SQLite sea más accesible mediante interacción en lenguaje natural, y su diseño abierto y extensible puede ampliar la forma en que los usuarios de Datasette obtienen información sin escribir consultas manualmente. La integración con gráficos apunta a flujos de visualización asistidos por IA, lo que reduce la barrera para usuarios no programadores y acelera el análisis. Datasette Agent es un complemento de código abierto para Datasette impulsado por modelos de lenguaje, con una vista previa pública en agent.datasette.io que solo pide iniciar sesión con GitHub para desalentar el abuso. Datasette Charts puede sugerir gráficos para cualquier tabla, vista o consulta SQL y conecta las solicitudes de gráficos del chat con el mismo sistema de gráficos.
+
+Pasamos a la siguiente noticia.
+
+Una Macintosh Plus original de 4 MB ejecuta Linux 7.3
+El proyecto Nugget Linux de Action Retro demuestra Linux 7.3 ejecutándose en una Macintosh Plus sin modificar y con 4 MB de RAM. Aunque su impacto práctico es limitado, la hazaña destaca el soporte continuo del kernel Linux para la antigua familia Motorola 68000 y anima a explorar los límites mínimos del hardware en la retrocomputación. La Macintosh Plus, lanzada en 1986 con un procesador Motorola 68000 y 1 MB de RAM ampliable a 4 MB, no tiene MMU, por lo que el proyecto se apoya en la ruta NOMMU del kernel asociada históricamente con μClinux.
+datasette-llm 0.2a0 añade el subcomando LLM a Datasette
+El lanzamiento alfa datasette-llm 0.2a0, publicado el 5 de diciembre de 2026, incorpora el subcomando datasette llm, que expone los comandos estándar de LLM dentro de Datasette y permite configurar claves API con datasette llm keys set openai. Esto reduce la fricción para quienes instalaron Datasette mediante Homebrew o uv tool install datasette y no tenían LLM en el PATH, facilita la configuración de modelos de lenguaje y mejora la integración con complementos como Datasette Agent. Como Datasette Agent ya depende de datasette-llm, que a su vez depende de LLM, el nuevo subcomando ofrece los comandos de LLM sin requerir un ejecutable LLM separado en el PATH del usuario; antes era necesario invocar LLM directamente.
+
+Esto fue todo por hoy. Soy Elena, y esto fue Daily, tu resumen diario de tecnología.
+Nos escuchamos mañana.
