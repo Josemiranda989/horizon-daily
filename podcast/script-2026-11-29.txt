@@ -1,0 +1,53 @@
+Daily, el resumen diario de tecnología e inteligencia artificial.
+Edición del 29 de noviembre de 2026.
+
+Comenzamos con las noticias más destacadas del día.
+
+FP64 es lo que quieres, INT8 es lo que necesitas, FP4/6/8 es lo que tienes
+El artículo propone un método de optimización combinatoria para ejecutar multiplicaciones de matrices FP64 exactas en GPUs de IA descomponiéndolas en operaciones de baja precisión (INT8/FP4/FP6/FP8) mediante aritmética modular. Esto podría permitir que cargas de trabajo de computación científica que requieren doble precisión se ejecuten eficientemente en aceleradores de IA diseñados para baja precisión, reduciendo costos y aumentando el rendimiento. El método utiliza el teorema chino del resto para descomponer y reensamblar resultados exactos, y busca minimizar el número de GEMMs necesarias. El FP64 por hardware en GPUs NVIDIA tiene un rendimiento de 1:64 en comparación con FP32, por lo que la emulación por software con unidades tensoriales de baja precisión puede ser más rápida.
+
+Pasamos a la siguiente noticia.
+
+PocketBase se traslada de GitHub a la forja auto-hospedada BugStage
+PocketBase, un backend de código abierto, ha trasladado su repositorio de GitHub a BugStage, una forja de git auto-hospedada creada por el mismo mantenedor, según se anunció en la incidencia 7872. Este cambio plantea preguntas importantes sobre la sostenibilidad y accesibilidad de los proyectos de código abierto que abandonan plataformas centralizadas como GitHub. Podría influir en otros mantenedores para considerar forjas auto-hospedadas, afectando cómo los desarrolladores descubren y contribuyen a los proyectos. BugStage es un servidor web git y foro de discusión ligero diseñado para proyectos de un solo mantenedor, con solo tres niveles de acceso y una advertencia explícita de que es un proyecto secundario. PocketBase en sí es un backend auto-hospedado en un único archivo ejecutable, que incluye una base de datos en tiempo real basada en SQLite, autenticación, almacenamiento de archivos y un panel de administración.
+
+Pasamos a la siguiente noticia.
+
+Show HN: Réplica en miniatura en vivo del aeropuerto SFO
+Un desarrollador creó una pequeña réplica en vivo del Aeropuerto Internacional de San Francisco (SFO) que funciona en el navegador y muestra posiciones reales de aviones, audio real del control de tráfico aéreo, libreas personalizadas e incluye los sistemas de tránsito AirTrain y BART, además de numerosos huevos de pascua. El proyecto se compartió en Hacker News y rápidamente ganó atención. Este proyecto demuestra cómo se pueden combinar datos en tiempo real y visualización web en una experiencia atractiva y accesible, que resuena con la comunidad del Área de la Bahía y los entusiastas de la aviación. Se une a una ola reciente de visualizaciones similares de ciudades en miniatura en vivo en Hacker News, lo que destaca un interés creciente en este nicho. La réplica funciona completamente en el navegador e integra datos de vuelo en vivo para las posiciones de los aviones, audio real del control de tráfico aéreo (probablemente de LiveATC.net), libreas personalizadas de aerolíneas y representaciones animadas del AirTrain de SFO y de BART. También incluye muchos huevos de pascua ocultos para que los usuarios los descubran.
+
+Pasamos a la siguiente noticia.
+
+Gmail finaliza la función "Enviar como" en enero de 2027
+A partir de enero de 2027, Gmail finalizará el soporte para enviar correos desde direcciones de terceros mediante la función "Enviar como", lo que afectará a los usuarios que envían desde cuentas que no son de Gmail o alias dentro de Gmail. Este cambio podría obligar a millones de usuarios que dependen de dominios personalizados o servicios de correo externos a replantear su configuración de correo, lo que potencialmente los empuja a otros proveedores o clientes de correo, y afecta el bloqueo del ecosistema de Google. El anuncio oficial indica que a partir de enero de 2027, la función "Enviar como" ya no permitirá enviar correos desde cuentas de terceros en la versión web o en las aplicaciones móviles de Gmail; se recomienda a los usuarios usar métodos alternativos como el reenvío o clientes de correo dedicados. La función permitía enviar correos desde direcciones que el usuario posee, usando credenciales SMTP.
+
+Pasamos a la siguiente noticia.
+
+Degradar silenciosamente las capacidades de los modelos de IA es sabotaje
+Un tuit de Tim Sweeney desató una discusión en Hacker News sobre la degradación silenciosa de las capacidades de los modelos de IA por parte de los proveedores, sin cambiar el nombre del modelo ni la API, calificándola de sabotaje y fraude. Esto importa porque la degradación silenciosa socava la confianza de los usuarios y puede considerarse fraude legal; los desarrolladores y empresas que dependen de un rendimiento constante se enfrentan a fallos inesperados y esfuerzo desperdiciado. Técnicamente, la degradación ocurre detrás de nombres de API sin cambios, lo que dificulta que los usuarios la detecten. Los comentarios destacan zonas grises entre que un modelo sea malo en una tarea, haya sido empeorado deliberadamente o tergiverse sus capacidades; un comentarista sugiere que Anthropic podría estar degradando activamente el Claude público para la investigación en IA.
+
+Pasamos a la siguiente noticia.
+
+Ilustraciones con IA basadas en código superan a modelos de imagen dedicados
+Simon Willison informa que los LLM de frontera lanzados a finales de 2026, como Gemini 4 Neon, pueden generar ilustraciones útiles y editables mediante código (SVG, HTML/CSS, Canvas) en lugar de usar modelos de imagen dedicados. Este cambio permite un diseño iterativo sin las limitaciones de la generación de imágenes basada en píxeles, lo que hace que los recursos visuales generados por IA sean más prácticos para diseñadores y desarrolladores que necesitan activos editables y versionables. Willison usó Gemini 4 Neon en AI Studio para crear un póster SVG del proyecto de recuperación del kākāpō; el modelo realizó búsquedas web para encontrar cifras precisas de población (por ejemplo, 325 aves en 2026) e incluyó detalles como el fruto rojo del rimu. Los SVG se pueden editar directamente en texto o con herramientas como Inkscape, Adobe Illustrator o Boxy SVG.
+
+Pasamos a la siguiente noticia.
+
+Científico denuncia arresto de ICE pese a papeles de visa en regla
+Un científico denunció públicamente haber sido arrestado por el Servicio de Control de Inmigración y Aduanas (ICE) de EE. UU. pese a tener toda su documentación de visa en regla, sin una infracción legal aparente. El caso evidencia la situación precaria de los inmigrantes altamente calificados con visas de trabajo y podría disuadir a científicos y profesionales tecnológicos de ir o permanecer en Estados Unidos, afectando la investigación y la innovación. Según un comentarista, el científico excedió la fecha de vencimiento original de su visa H1-B, pero estaba legalmente autorizado a seguir trabajando hasta 240 días mientras se tramitaba su solicitud de renovación; la denegación de su tarjeta verde durante ese período pudo llevar a ICE a tratarlo erróneamente como fuera de estatus. Estos detalles provienen de la discusión comunitaria y no han sido confirmados de forma independiente.
+
+Pasamos a la siguiente noticia.
+
+El elefante en la sala de servidores: más del 50% de los sitios de WordPress ejecutan PHP que quedará fuera de soporte en enero
+
+Pasamos a la siguiente noticia.
+
+Más de la mitad de los sitios WordPress ejecutan versiones de PHP que quedarán fuera de soporte en enero, lo que plantea riesgos de seguridad y desafíos de actualización.
+
+Pasamos a la siguiente noticia.
+
+Adafruit comparte la advertencia de Feynman sobre la 'enfermedad de la computadora'
+La entrada del blog de Adafruit del 13 de enero de 2020 rescató la descripción de Richard Feynman sobre la 'enfermedad de la computadora'—la compulsión de jugar con las computadoras—que observó en Los Alamos mientras trabajaba con Stan Frankel en los primeros proyectos de computación. La publicación destaca la tensión entre la exploración lúdica y la investigación enfocada en la computación, y refleja la influencia duradera de Feynman en la cultura hacker y las actitudes hacia la innovación. La cita de Feynman describe cómo los trabajadores de la computación se absorben en el retoque, construyendo programas cada vez más elaborados, y descuidan su trabajo previsto. La discusión comunitaria incluye un recordatorio de que el libro '¿Está usted de broma, Sr. Feynman?' fue escrito en realidad por Ralph Leighton, no por el propio Feynman.
+
+Esto fue todo por hoy. Soy Elena, y esto fue Daily, tu resumen diario de tecnología.
+Nos escuchamos mañana.
