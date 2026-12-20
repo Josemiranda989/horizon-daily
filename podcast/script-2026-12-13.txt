@@ -1,0 +1,60 @@
+Daily, el resumen diario de tecnología e inteligencia artificial.
+Edición del 13 de diciembre de 2026.
+
+Comenzamos con las noticias más destacadas del día.
+
+OpenAI publica pruebas formalizadas en Lean de la conjetura abc y la hipótesis de Riemann
+A mediados de diciembre de 2026, OpenAI publicó un preprint y una formalización en Lean que afirman demostrar la conjetura abc y la hipótesis de Riemann, incluida la hipótesis extendida de Riemann. Si se verifica, resolvería dos de los problemas abiertos más importantes de la teoría de números; la conjetura abc implica numerosos resultados profundos y una prueba en Lean ofrecería certeza verificable por computadora. La formalización en Lean tiene unas 100 mil líneas de código, aproximadamente 27 mil para abc y 70 mil para trascendencia, excluyendo mathlib, y el lote también incluye la hipótesis extendida de Riemann y la conjetura de Schanuel. Andrew Sutherland compiló la formalización, pero hasta diciembre de 2026 la comunidad matemática en general aún no la había verificado.
+
+Pasamos a la siguiente noticia.
+
+Detectan imágenes reutilizadas en artículos sobre Alzheimer mediante análisis con GPU
+Casey Handmer utilizó una GPU para comparar regiones de imágenes entre artículos sobre Alzheimer de los mismos investigadores y detectó figuras duplicadas que habían sido recortadas, reescaladas, rotadas, reflejadas, recoloreadas o con contraste invertido. El análisis sugiere una reutilización sistemática de imágenes y un posible fraude científico en estudios influyentes sobre Alzheimer. Si la reutilización de imágenes es generalizada, décadas de investigación sobre Alzheimer y conclusiones clínicas podrían quedar en entredicho, erosionando la confianza en la revisión por pares y desviando potencialmente el desarrollo de fármacos. El bajo coste del análisis con GPU demuestra que las revistas podrían examinar los manuscritos de forma mucho más rigurosa. Según el informe, el método comparó cada región de imagen con todas las demás del mismo investigador, tolerando recortes, reescalado, rotación, reflejo, recoloreado e inversión de contraste por menos de 100 dólares y unos días en una sola GPU. Servicios como Proofig e Imagetwin también detectan figuras duplicadas, volteadas, rotadas o superpuestas dentro de un manuscrito y entre distintos artículos.
+
+Pasamos a la siguiente noticia.
+
+Fallo en driver AP de MediaTek permite evadir WPA2/WPA3 y recuperar claves SAE
+Se ha revelado una vulnerabilidad crítica en el controlador de punto de acceso Wi-Fi de MediaTek que permite eludir la autenticación WPA2/WPA3, recuperar claves SAE y provocar denegación de servicio antes de la autenticación. Los chips de MediaTek se usan ampliamente en routers de consumo, puntos de acceso y dispositivos OpenWrt, por lo que una evasión previa a la autenticación podría exponer muchas redes domésticas y de pequeñas empresas a accesos no autorizados o interrupciones. Los comentarios indican que el problema puede explotarse incluso con WPS desactivado, y señalan un análisis detallado del investigador, además de una falla comparable en el parser Wi-Fi de Broadcom que permitía ejecución remota de código sin autenticación.
+
+Pasamos a la siguiente noticia.
+
+El proyecto Safe C propone C y C++ con memoria segura verificada en compilación
+El proyecto Safe C introduce un subconjunto verificablemente seguro de ISO C e ISO C++ en el que los errores de memoria se detectan en tiempo de compilación, eliminando new y delete crudos, la aritmética de punteros, las conversiones no comprobadas y las referencias que sobreviven a los datos a los que apuntan. El objetivo es ofrecer garantías de seguridad de memoria similares a las de Rust manteniendo sintaxis existente de C y C++ para el código comprobado. Los defectos de seguridad de memoria son una causa principal de vulnerabilidades explotables en el software de sistemas, y un subconjunto de C/C++ comprobado en compilación podría reducir ese riesgo sin obligar a reescribirlo todo en otro lenguaje. Podría hacer más práctico el endurecimiento incremental de grandes bases de código heredadas en C y C++. El subconjunto propuesto mantiene los datos de tamaño variable en std::vector, solo permite arreglos integrados cuando su longitud se conoce en tiempo de compilación y trata las vistas de C++ como préstamos. Según la discusión, actualmente carece de objetos con conteo de referencias estilo COM y de autodestrucción, y el mecanismo exacto de comprobación de préstamos no está del todo explicado en el resumen.
+
+Pasamos a la siguiente noticia.
+
+Investigador extrae firmware de Bosch Smart Home mediante inyección electromagnética de fallos
+Un artículo técnico documenta cómo la inyección electromagnética de fallos (EMFI) puede eludir el bloqueo de depuración de un microcontrolador Silicon Labs EFM32 en un dispositivo Bosch Smart Home, lo que permite extraer el firmware. Esto demuestra que incluso los dispositivos domésticos inteligentes con protección de lectura pueden verse comprometidos mediante la inyección de fallos física, lo que subraya la necesidad de defensas de hardware y de tener en cuenta los canales laterales en el diseño de IoT. El ataque utiliza pulsos electromagnéticos de alta intensidad para inducir fallos que eluden el bloqueo de depuración del microcontrolador; requiere acceso físico y equipo de inyección de fallos, y existen opciones abiertas de bajo costo como Faulty Cat.
+
+Pasamos a la siguiente noticia.
+
+Página del MIT explica la hipótesis extendida de Riemann y aviva un debate sobre IA
+Una página del MIT de Andrew Sutherland que presenta la hipótesis extendida de Riemann (ERH) se convirtió en el centro de una amplia discusión en Hacker News con 386 puntos y 216 comentarios. La conversación se centró menos en un nuevo avance que en la formalización matemática asistida por IA y en las demostraciones verificables por máquina. La atención refleja un cambio más amplio hacia el uso de asistentes de demostración y grandes modelos de lenguaje para formalizar conjeturas matemáticas profundas como la ERH. Si esas demostraciones se vuelven verificables por máquina, podrían aumentar la confianza en resultados no demostrados durante mucho tiempo y transformar la manera en que los matemáticos validan y comparten el conocimiento. La ERH afirma que, para cada cuerpo numérico K, todo cero de la función zeta de Dedekind en la franja crítica 0
+
+Pasamos a la siguiente noticia.
+
+Microsoft Edge facilita mucho la instalación de aplicaciones web progresivas
+Microsoft Edge publicó una entrada el 10 de diciembre de 2026 anunciando mejoras para descubrir e instalar aplicaciones web progresivas (PWA). Los comentarios apuntan a una posible prueba de origen del elemento HTML , aunque el ejemplo enlazado no lo demuestra con claridad. Las PWA permiten distribuir una sola aplicación basada en web que se instala en distintas plataformas sin paquetes nativos ni aprobación de tiendas, por lo que una instalación más fácil podría acelerar su adopción. Sin embargo, la probable resistencia de Apple implica que los usuarios de Safari en iPhone y iPad podrían no obtener la misma experiencia, lo que limita el beneficio multiplataforma. Según un comentario de la comunidad, el ejemplo de código abierto enlazado en la publicación (awesome-app.com, que redirige a yap.town) no implementaba realmente la función en ese momento, pese a incluir un comentario HTML que hacía referencia a una prueba de origen del elemento HTML con vencimiento el 2026-10-05. Otro comentarista citó el cierre por parte de Apple de la posición de estándares de WebKit número 463 y la remisión a la 619 como prueba de que Apple probablemente no adoptará esta capacidad.
+
+Pasamos a la siguiente noticia.
+
+TableTop-Beamer lleva el mapeo de proyección atmosférico a los juegos de mesa
+El proyecto de código abierto TableTop-Beamer combina un proyector, una cámara USB, una Raspberry Pi y una PC para detección y calibración automática, añadiendo efectos atmosféricos de mapeo de proyección a partidas físicas de juegos de mesa. Muestra una vía nicho pero tangible para el juego de mesa asistido por visión por computador, con potencial para hacer más inmersivas las partidas físicas, aunque la complejidad de la instalación y la creación de contenido pueden limitar su uso doméstico cotidiano. La configuración de GitHub usa una Raspberry Pi conectada a una cámara USB y un proyector; los fotogramas de la cámara se envían a una PC para detección y calibración automática, y luego la PC transmite las imágenes. Los comentarios señalan similitudes con DynamicLand/Realtalk y Tilt Five, y sugieren alternativas como televisores planos grandes o proyectores más brillantes.
+
+Pasamos a la siguiente noticia.
+
+Se venden programas espaciales personalizados y cambia la geopolítica
+Un análisis de Ars Technica publicado en diciembre de 2026 sostiene que los países ya no necesitan mantener programas espaciales nacionales propios, porque ahora pueden comprar capacidades espaciales personalizadas a proveedores comerciales, lo que podría reconfigurar las dinámicas de poder global. Este cambio podría reducir las barreras para que países más pequeños accedan a capacidades espaciales, pero también podría debilitar el control estatal tradicional sobre activos estratégicos y modificar la gestión de alianzas, seguridad y geopolítica. El análisis es de alto nivel y se centra en las implicaciones estratégicas, sin nombrar proveedores, precios ni especificaciones técnicas concretas. Comercialmente, estas capacidades pueden apoyarse en servicios de lanzamiento espacial y en modelos de datos satelitales como servicio.
+
+Pasamos a la siguiente noticia.
+
+Usuarios de Hacker News comparten sus libros de nicho favoritos y olvidados
+Un hilo de Ask HN titulado "¿Cuáles son tus libros de nicho favoritos?" ha reunido 414 puntos y 461 comentarios, con recomendaciones de obras poco conocidas sobre química, filosofía, ciencia de los alimentos, arquitectura y estudios de la conciencia. La discusión saca a la luz libros intelectualmente diversos y poco convencionales, y muestra cómo la curación comunitaria puede descubrir textos valiosos que los feeds basados en algoritmos suelen pasar por alto. Entre las recomendaciones figuran "On Food and Cooking" de Harold McGee, "A Pattern Language" de Christopher Alexander, "The Origin of Consciousness in the Breakdown of the Bicameral Mind" de Julian Jaynes y la serie "Oxford Handbook" de Oxford University Press.
+
+Pasamos a la siguiente noticia.
+
+Datasette incorpora inicio de sesión con Bluesky/AT Protocol sin configurar OAuth
+Simon Willison publicó el complemento datasette-auth-atproto 0.1 el 12 de diciembre de 2026, que añade a Datasette la opción de "iniciar sesión con Bluesky" compatible con Bluesky o cualquier otra identidad del AT Protocol. A diferencia de datasette-auth-github, no requiere configurar previamente un proveedor OAuth y funciona inmediatamente después de instalarlo. Esto reduce la barrera de autenticación en Datasette al eliminar la configuración en paneles OAuth de terceros, lo que facilita proteger herramientas de datos autogestionadas con identidades descentralizadas. También se alinea con el creciente ecosistema del AT Protocol y los identificadores portátiles de Bluesky. En datasette-auth-atproto 0.1, los usuarios introducen su handle de Bluesky o un DID y son enviados al servidor de autorización de su propia cuenta para aprobar el inicio de sesión; funciona con Bluesky y con cualquier PDS (servidor de datos personales) del AT Protocol, incluidos los autogestionados. La experiencia de acceso usa un identificador similar a una URL, parecido al enfoque de OpenAI.
+
+Esto fue todo por hoy. Soy Elena, y esto fue Daily, tu resumen diario de tecnología.
+Nos escuchamos mañana.
