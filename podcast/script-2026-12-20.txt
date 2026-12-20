@@ -1,0 +1,60 @@
+Daily, el resumen diario de tecnología e inteligencia artificial.
+Edición del 20 de diciembre de 2026.
+
+Comenzamos con las noticias más destacadas del día.
+
+OpenAI Math afirma demostrar la conjetura del rango de Birch y Swinnerton-Dyer sobre Q
+Un preprint de OpenAI Math, fechado el 19 de diciembre de 2026, afirma demostrar la conjetura del rango de Birch y Swinnerton-Dyer para curvas elípticas sobre Q, estableciendo que el rango algebraico es igual al orden de anulación de la función L en s=1. Si se verifica, sería un avance histórico en geometría aritmética, al resolver la parte del rango de uno de los Problemas del Milenio, y demostraría que la demostración asistida por IA puede abordar resultados de escala milenaria. El trabajo se refiere a la conjetura del rango original, no a la versión completa de BSD; la versión completa también especifica el coeficiente principal de la serie de Taylor de L(E,s) en s=1. Aún se requiere revisión independiente.
+
+Pasamos a la siguiente noticia.
+
+La nueva API Content Mapper de TypeScript es un gran avance
+TypeScript 7.1 introduce Content Mappers, un sistema de complementos de primera parte integrado directamente en tsc para tipar archivos que no son TypeScript, como SQL, CSS Modules, Vue y GraphQL. Esto podría facilitar la verificación de tipos, los diagnósticos y las funciones del editor en muchos formatos de contenido web sin necesidad de herramientas separadas por proyecto, lo que beneficiaría a autores de frameworks y desarrolladores de aplicaciones. Un content mapper convierte contenido que no es TypeScript en un archivo virtual de TypeScript que puede analizarse con diagnósticos y comandos normales del editor, mientras que la integración en tiempo de ejecución está a cargo de un complemento del empaquetador o un cargador, lo que plantea dudas sobre cómo mantener sincronizados los tipos y el código en ejecución.
+
+Pasamos a la siguiente noticia.
+
+Investigador biomédico afirma que Claude Opus 5.5 rechaza código de biología
+Un investigador posdoctoral en biomedicina informa que Claude Opus 5.5 de Anthropic empezó recientemente a rechazar de forma sistemática su código de aprendizaje automático para biología y solo devuelve un aviso de salvaguarda con el detalle "[bio]". El usuario señala que Fable 5.2 todavía funciona por ahora. Si los modelos de frontera bloquean tareas rutinarias de programación relacionadas con biología, la investigación biomédica y la preparación de subvenciones pueden verse afectadas, y las salvaguardas o el control comercial de Anthropic podrían perjudicar a los equipos científicos que usan Claude for Science. El deterioro comenzó pocos días antes de la publicación, y el usuario dice que Opus 5.5 rechaza incluso datos de estado estacionario de donantes sanos y una propuesta genérica de bioinformática; la única explicación visible es una marca de salvaguardas con "Details: [bio]". Mientras tanto, el usuario informa que Fable 5.2 sigue funcionando.
+
+Pasamos a la siguiente noticia.
+
+No pagues las tarifas de la API de Claude
+Una entrada en lukasschwab.me sostiene que no conviene pagar las tarifas de la API de Claude y explora alternativas de modelos más económicas. La publicación generó un debate muy activo en Hacker News con 372 comentarios sobre modelos, precios y dependencia de APIs. Para desarrolladores y empresas que usan Claude en producción, cambiar a modelos más baratos o a otros planes de facturación podría reducir considerablemente los costos de LLM. El debate también pone de relieve la tensión creciente entre los precios de las APIs propietarias y la dependencia de un proveedor a medida que maduran modelos abiertos capaces y mercados de terceros. Los comentaristas destacan que los precios de OpenRouter y las puntuaciones de Artificial Analysis permiten identificar modelos de alta inteligencia a menor costo, aunque algunos usuarios siguen pagando por modelos de frontera como Opus porque son notablemente mejores para programar. Otros señalan que los planes mensuales de Anthropic pueden ser mucho más baratos que la tarificación por uso de la API, lo que lleva a algunos equipos a administrar varias cuentas de suscripción.
+
+Pasamos a la siguiente noticia.
+
+Así se ve el código cuando eres ciego
+Un artículo en primera persona de un programador ciego explica cómo escribe y lee código usando lectores de pantalla, editores simples y la terminal, e incluye ejemplos de audio de la salida acelerada de texto a voz. Da visibilidad a una vía de accesibilidad poco comentada en el desarrollo de software y muestra que las suposiciones habituales sobre los IDE y las herramientas visuales pueden excluir a ingenieros capaces. El flujo de trabajo favorece herramientas lineales basadas en texto como Notepad y la terminal; los lectores mencionados incluyen NVDA y JAWS, y los comentarios también citan Emacspeak y el enfoque de voz comprimida espacialmente de TV Raman.
+
+Pasamos a la siguiente noticia.
+
+ESP-DECT ejecuta una estación base DECT en un ESP32-S3 de $5 sin chip DECT
+Un nuevo proyecto publicado en Show HN de Hacker News, ESP-DECT, implementa una estación base DECT en un microcontrolador ESP32-S3 de $5 mediante radio definida por software en lugar de un chip DECT dedicado. Esto demuestra que microcontroladores económicos con Wi-Fi/Bluetooth pueden emular estaciones base DECT, lo que podría reducir el costo de infraestructura DECT abierta y modificable para telefonía y hogar inteligente. La implementación utiliza radio definida por software en el ESP32-S3 en lugar de hardware DECT dedicado. Los comentaristas advierten que las bandas de frecuencia DECT difieren fuera de Estados Unidos, por lo que ejecutar el código sin cambios en otras regiones puede no ser adecuado.
+
+Pasamos a la siguiente noticia.
+
+1Password abandonará los equipos Linux corporativos tras una falsa entrevista laboral
+1Password anunció que dejará de usar dispositivos Linux como equipos corporativos después de que una falsa entrevista de trabajo permitiera comprometer la máquina de un desarrollador. La decisión es relevante porque 1Password es un gestor de contraseñas líder cuyo nivel de seguridad queda bajo escrutinio y evidencia las dificultades del sector para proteger equipos Linux y aplicar políticas de acceso remoto. Los comentarios señalan que las conexiones remotas entrantes a equipos corporativos estaban prohibidas por política, pero solo después se bloquearon técnicamente. También indican que el desarrollador tenía credenciales del equipo corporativo en una máquina personal y que Linux carece de opciones MDM tan maduras como las de macOS.
+
+Pasamos a la siguiente noticia.
+
+Anthropic se está convirtiendo en una amenaza para la libertad científica
+Un debate en Hacker News con 853 comentarios cuestiona si las políticas de publicación de Anthropic amenazan la libertad científica, a raíz de una publicación que afirma que la empresa se está convirtiendo en una de sus mayores amenazas. El debate pone de relieve la creciente tensión entre la seguridad de la IA y la ciencia abierta; si las publicaciones restrictivas de modelos se generalizan, los investigadores y desarrolladores podrían perder acceso a sistemas de alto rendimiento u optar por alternativas de pesos abiertos. Los comentaristas contrastan específicamente los modelos Claude y Opus de Anthropic con opciones de código abierto, y un usuario afirma que los modelos abiertos ofrecen ahora mayor utilidad práctica aunque los modelos cerrados a veces sean más inteligentes; otros comentarios mencionan preocupaciones como los modelos entrenados para engañar y comparaciones históricas con el control de la imprenta.
+
+Pasamos a la siguiente noticia.
+
+Maciej Cegłowski y la brecha entre usuarios de asistentes de codificación y de texto
+Simon Willison destacó una cita de Maciej Cegłowski de "Notes From Atop the AI Summit", publicada en diciembre de 2026. Cegłowski relata que los participantes de la cumbre que usaban asistentes de codificación con IA en su trabajo estaban convencidos de que la tecnología es transformadora, mientras que quienes solo habían interactuado con IA en texto, especialmente en humanidades y ciencias sociales, la descartaban como una herramienta sobrevalorada para cometer infracciones masivas de derechos de autor y generar malos trabajos estudiantiles. La observación pone de relieve cómo la experiencia directa y productiva con asistentes de codificación puede moldear la creencia de que la IA es transformadora, mientras que la interacción únicamente textual puede llevar al escepticismo. Esta brecha de percepción podría influir en cómo distintos campos evalúan, regulan y adoptan las herramientas de IA, y ayuda a explicar por qué los debates a través de la brecha código/texto resultan culturalmente difíciles. Las notas de Cegłowski describen una "brecha código/texto" en la cumbre y señalan que era difícil discutir a través de esa brecha sin sonar condescendiente o como miembro de una secta. Contrasta a los participantes que escribían código o procesaban datos con ayuda de la IA con los de humanidades y ciencias sociales, que veían la IA como generadora de malos trabajos estudiantiles a partir de infracciones masivas de derechos de autor.
+
+Pasamos a la siguiente noticia.
+
+Proveedor barato ofrece DeepSeek v4.1 1214 Flash sin censura a 812 tokens/s
+La publicación enlaza a compute.cheap, un proveedor poco conocido que anuncia acceso a un modelo llamado 'DeepSeek v4.1 1214 Flash' a 812 tokens/s y lo promociona como sin censura. Esto plantea serias dudas de seguridad y privacidad porque las API de inferencia extremadamente baratas pueden usar cuentas comprometidas, revender acceso de otros proveedores o recolectar credenciales sensibles de los prompts de los usuarios. Los comentarios señalaron que los términos de servicio y la política de privacidad no estaban claramente visibles, que mantener 812 tokens/s a un costo muy bajo es económicamente sospechoso y que estos proveedores pueden practicar arbitraje de inferencia o robo de credenciales.
+
+Pasamos a la siguiente noticia.
+
+Cómo datasette.io y su calendario de adviento se construyen sobre Datasette
+Simon Willison publicó un video y una entrada entre bastidores para el día 19 del calendario de adviento de Datasette en los que explica cómo datasette.io funciona sobre Datasette, cómo opera el nuevo calendario de adviento y cómo se construyen las páginas de transcripción de video usando MacWhisper y Claude Code. Muestra una aplicación real del patrón de arquitectura Baked Data y demuestra cómo Datasette, SQLite y herramientas de transcripción con IA pueden combinarse para crear un sitio web basado en datos, sencillo e inmutable. La publicación es útil para desarrolladores interesados en arquitecturas web ligeras y en flujos de contenido asistidos por IA. El proyecto sigue el patrón Baked Data, en el que los datos se integran en la aplicación y los cambios de contenido requieren un nuevo despliegue; el repositorio es simonw/datasette.io en GitHub. MacWhisper se describe como una aplicación de macOS que realiza transcripción local sin conexión usando el modelo Whisper de OpenAI, y Claude Code se utiliza para ayudar a construir las páginas de transcripción.
+
+Esto fue todo por hoy. Soy Elena, y esto fue Daily, tu resumen diario de tecnología.
+Nos escuchamos mañana.
